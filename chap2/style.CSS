@@ -1,0 +1,55 @@
+.rouge  {
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+    background-color: palegoldenrod;
+}
+
+.violet {
+    font-family: Arial, Helvetica, sans-serif;
+    color: purple;
+    font-size: 16px;
+}
+
+.marge_top {
+    margin-top: 20px;
+}
+
+.Arial_11px{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin-top: 25px;
+    text-indent : 20px;
+}
+
+.Arial_15px_bleu_gras {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    color : blue;
+    font-size: 15px;
+}
+
+.Times_new_roman_12px_italiques {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-indent : 1cm;
+}
+
+.format_13px {
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+.alinea_12 {
+    text-indent : 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.bleu_clair{
+    color : rgb(14, 169, 221);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}

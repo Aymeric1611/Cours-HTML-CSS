@@ -1,0 +1,23 @@
+.format_13px:hover{
+    color: green;
+}
+
+.Arial_15px_bleu_gras:hover{
+    color: green;
+}
+
+.Arial_15px_bleu_gras:active{
+    text-decoration: underline;
+}
+
+p:hover{
+    font-style: italic; 
+}
+
+a:visited{
+    color: blue;
+}
+
+a:active{
+    color: blue;
+}

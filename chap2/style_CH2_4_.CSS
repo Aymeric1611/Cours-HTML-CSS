@@ -1,0 +1,38 @@
+body{
+    color: white;
+    background-color: gray;
+}
+p, h3{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.article1{
+    background: url('pingouin.png') center left no-repeat;
+    background-size: contain;
+    margin-top: 20px;
+    background-color: rgb(125, 125, 235);
+    opacity: 0.8;
+    border: 10px, orange, dashed;
+    background-clip: border-box;
+}
+
+.article2{
+    background: url('pingouin.png') center left no-repeat;
+    background-size: contain;
+    margin-top: 20px;
+    background-color: rgb(64, 131, 64);
+    opacity: 0.8;
+    border: 10px, orange, dashed;
+    background-clip: padding-box;
+}
+
+.article3{
+    background: url('pingouin.png') center left no-repeat;
+    background-size: contain;
+    margin-top: 20px;
+    background-color:rgb(133, 63, 133);
+    opacity: 0.8;
+    border: 10px, orange, dashed;
+    background-clip: content-box;
+}
